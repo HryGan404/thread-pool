@@ -1,6 +1,6 @@
 # thread-pool
 
-A head-only thread pool that includes a sequential task queue
+A header-only C++17 thread pool with a sequential task queue.
 
 This header-only C++17 implementation takes inspiration from LLVM.
 Submit independent jobs to a pool or use a queue when one job must finish
